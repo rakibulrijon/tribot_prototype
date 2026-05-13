@@ -1,0 +1,7 @@
+{
+	"name": "Tribot Frontend",
+	"build": {
+		"dockerfile": "../Dockerfile",
+		"context": ".."
+	}
+}

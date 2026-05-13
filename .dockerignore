@@ -1,0 +1,12 @@
+node_modules
+dist
+build
+backend
+.env
+.env.*
+.git
+.gitignore
+*.md
+.vscode
+.idea
+.DS_Store
