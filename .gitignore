@@ -94,3 +94,5 @@ jspm_packages/
 
 # Bolt specific
 .bolt/
+playwright-report/*
+test-results/*
